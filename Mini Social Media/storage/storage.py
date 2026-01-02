@@ -1,7 +1,4 @@
 import os
-# -------------------
-# In-memory storage
-# -------------------
 users = {}
 posts = []
 post_id_counter = 1
